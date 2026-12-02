@@ -18,21 +18,23 @@
 <body>
 <main>
   <h1>代表室の道具</h1>
-  <p>最終更新：2026年11月17日</p>
-  <p>この道具は、持ち主が個人で運営している3つの YouTube チャンネル（「IF:ZERO」「大地の解読室」「歴史の脇役」）のために、持ち主ひとりが自分のパソコンで使う、社内用のプログラムです。一般の人に向けたサービスではなく、ほかの人はログインも利用もできません。</p>
+  <p>最終更新：2026年12月3日</p>
+  <p>この道具は、持ち主が個人で運営している5つの YouTube チャンネル（「ここ掘れハテナ」「歴史の脇役」「犯人は何県」「犯人はどこの国」「IF:ZERO」）のために、持ち主ひとりが自分のパソコンで使う、社内用のプログラムです。一般の人に向けたサービスではなく、ほかの人はログインも利用もできません。</p>
 
   <h2>できること</h2>
   <ul>
     <li><strong>自分のチャンネルの数字を読む</strong>：YouTube Analytics API・YouTube Reporting API で、持ち主が許可した自分のチャンネルの数字（表示回数・クリック率・再生・視聴時間など）を読みます。</li>
-    <li><strong>自分の動画を直す</strong>：YouTube Data API で、持ち主の自分の動画の題名・説明・サムネイルを差し替えたり、公開の予約をしたりします。</li>
+    <li><strong>自分の動画を直す</strong>：YouTube Data API で、持ち主の自分の動画の題名・説明・サムネイル・AI の使用の申告を設定したり、公開の予約や自分のチャンネルの再生リストづくりをしたりします。</li>
+    <li><strong>自分の動画のコメントを読む</strong>：返信の下書きを作るために、自分の動画についた公開のコメントを読みます。書いた人の名前は残さず、27日で消します。返信は持ち主が手で書き込みます。</li>
     <li><strong>企画のための調べもの</strong>：YouTube Data API で、自分のジャンルの公開動画を検索し、公開されている動画とチャンネルの情報（題名・公開日・再生回数など）を読みます。いまどんな話題が見られているかを知るためと、自分の企画がほかの人の最近の動画と重なっていないか確かめるために使います。</li>
-    <li><strong>同じジャンルのチャンネルの新しい動画を見る</strong>：決まった公開チャンネル（約76）の新しい公開動画の一覧を、YouTube の数字のまま読みます。YouTube の再生回数の順に並べることはありますが、点数・平均・伸び率などの新しい数字は作りません。</li>
+    <li><strong>同じジャンルのチャンネルの新しい動画を見る</strong>：決まった公開チャンネル（いま84）の新しい公開動画の一覧を、YouTube の数字のまま読みます。YouTube の再生回数の順に並べることはありますが、点数・平均・伸び率・経過時間あたりの数などの新しい数字は作りません。</li>
   </ul>
 
   <h2>データの扱い</h2>
   <ul>
     <li>結果は持ち主のパソコンの中のメモに出します。メモの整理と作業の手伝いに AI アシスタント（Anthropic・OpenAI のクラウドのサービス）を使うため、データの一部が送られることがあります。それ以外の人に見せたり、公開したり、売ったりしません。</li>
-    <li>ほかのチャンネルの情報は、YouTube API サービスの開発者ポリシーに従い、30日以内に消すか、取り直します。</li>
+    <li>ほかのチャンネルの情報は、YouTube API サービスの開発者ポリシーに従い、30日以内に消すか、取り直します（自動の掃除が毎日、27日をすぎたものを消します）。</li>
+    <li>自分のチャンネルの数字から、持ち主だけが見るための計算（中央値・割合など）をすることがあります。計算した値には印を付けて YouTube の数字と区別し、開発者ポリシーの許可（III.L）を申し込んでいます。</li>
     <li>くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</li>
   </ul>
 
@@ -45,21 +47,23 @@
 
   <h1 lang="en">Daihyoshitsu Tools</h1>
   <div lang="en">
-  <p>Last updated: November 17, 2026</p>
-  <p>This is an internal tool used by a single person, the owner, on the owner's own computer, for the three YouTube channels the owner runs as an individual creator ("IF:ZERO", "大地の解読室" and "歴史の脇役"). It is not a public service. No one else can sign in to it or use it.</p>
+  <p>Last updated: December 3, 2026</p>
+  <p>This is an internal tool used by a single person, the owner, on the owner's own computer, for the five YouTube channels the owner runs as an individual creator ("ここ掘れハテナ", "歴史の脇役", "犯人は何県", "犯人はどこの国" and "IF:ZERO"). It is not a public service. No one else can sign in to it or use it.</p>
 
   <h2>What it does</h2>
   <ul>
     <li><strong>Reads analytics for the owner's own channels</strong> through the YouTube Analytics API and the YouTube Reporting API, with the owner's OAuth authorization (impressions, click-through rate, views, watch time, and similar metrics).</li>
-    <li><strong>Updates the owner's own videos</strong> through the YouTube Data API: titles, descriptions and thumbnails, and scheduled publishing.</li>
+    <li><strong>Updates the owner's own videos</strong> through the YouTube Data API: titles, descriptions, thumbnails, the AI-disclosure setting, scheduled publishing, and playlists on the owner's own channels.</li>
+    <li><strong>Reads comments on the owner's own videos</strong> to draft replies. Commenters' names are not stored and comment text is deleted after 27 days. Replies are posted by the owner by hand.</li>
     <li><strong>Research for content planning</strong>: searches public videos in the owner's genres and reads public information about videos and channels (title, publish date, view count, etc.) through the YouTube Data API, to see which topics are being watched and to check that the owner's planned videos do not copy other creators' recent videos.</li>
-    <li><strong>Watches new videos in the same genres</strong>: reads the list of newly published public videos from a fixed set of about 76 public channels, with figures as provided by YouTube. Lists may be sorted by the view count as provided by YouTube, but the tool does not calculate scores, averages, growth rates or other new metrics from them.</li>
+    <li><strong>Watches new videos in the same genres</strong>: reads the list of newly published public videos from a fixed set of public channels (currently 84), with figures as provided by YouTube. Lists may be sorted by the view count as provided by YouTube, but the tool does not calculate scores, averages, growth rates, per-hour figures or other new metrics from them.</li>
   </ul>
 
   <h2>How data is handled</h2>
   <ul>
     <li>Results appear in local notes on the owner's computer. The owner uses AI assistant services (cloud services by Anthropic and OpenAI) to organize notes and assist with the work, so some data may be sent to them. Otherwise results are not shown to anyone else, published or sold.</li>
-    <li>Information about other channels is deleted or refreshed within 30 days, as required by the YouTube API Services Developer Policies.</li>
+    <li>Information about other channels is deleted or refreshed within 30 days, as required by the YouTube API Services Developer Policies (an automatic cleanup runs daily and deletes it at 27 days).</li>
+    <li>The tool may calculate values such as medians and ratios from the owner's own channel metrics, for the owner's own use only. These values are marked to distinguish them from YouTube metrics; permission under Developer Policies section III.L is being requested.</li>
     <li>See the <a href="privacy.html">Privacy Policy</a> for details.</li>
   </ul>
 
